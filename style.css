@@ -1,0 +1,215 @@
+body {
+  background-color: gray;
+}
+#title1 {
+  color: aliceblue;
+  font-size: 30px;
+  margin-bottom: 0cm;
+  font-family: "Times New Roman", Times, serif;
+}
+#title2 {
+  color: rgb(233, 229, 1);
+  font-family: "Times New Roman", Times, serif;
+}
+#search {
+  border-radius: 5px;
+  background-color: gray;
+  height: 30px;
+  width: 7cm;
+  margin-left: 20px;
+  border-style: groove;
+}
+#title3 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10px;
+  color: rgb(74, 74, 148);
+  font-weight: lighter;
+  margin-top: 0%;
+}
+h1 {
+  color: aliceblue;
+}
+h3 {
+  font-size: 15px;
+  text-align: justify;
+}
+h1.title1 {
+  color: rgb(204, 197, 197);
+}
+h3.title2 {
+  color: rgb(83, 107, 33);
+}
+.title {
+  display: flex;
+  align-items: first baseline;
+  margin-top: 0;
+}
+#xemphimchatluongcao {
+  margin-right: 0.5cm;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+.search {
+  background-color: gray;
+  display: flex;
+  align-items: first baseline;
+}
+hr {
+  color: darkorange;
+}
+.search {
+  color: gray;
+  width: 7cm;
+  height: 0.75cm;
+  border-radius: 6px;
+  margin-left: 2px;
+}
+input[type="search"]::placeholder {
+  color: gainsboro;
+  font-style: italic;
+}
+a {
+  padding: 0.5cm;
+  color: aliceblue;
+  text-decoration: none;
+}
+a:hover {
+  color: rgba(214, 165, 4, 0.979);
+}
+.banner {
+  /* border: 2px solid blue; */
+  padding: 3px;
+  text-align: center;
+  display: block;
+}
+.banner img {
+  width: 1000px;
+  height: 100px;
+  text-align: center;
+}
+#line_1 {
+  color: orange;
+}
+.phimle {
+  width: 200px;
+  height: 300px;
+}
+.tenphim {
+  text-align: center;
+  /* color: aliceblue; */
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: lighter;
+}
+.img {
+  /* border: 2px solid orangered; */
+  width: 100px;
+  height: 50px;
+  padding: 0;
+}
+.img img {
+  width: 190px;
+  height: 250px;
+  object-fit: cover;
+}
+.img img:hover {
+  transform: scale(2.05);
+  filter: brightness(1.1);
+}
+.film_group table {
+  display: inline-block;
+  vertical-align: top;
+}
+.ten_phim {
+  color: rgb(241, 158, 3);
+  font-weight: bold;
+  font-size: 20px;
+  text-align: center;
+  word-wrap: break-word;
+  word-break: break-word;
+}
+td:hover {
+  color: white;
+}
+/* ---------CSS index3-------------- */
+.picc {
+  display: flex;
+  gap: 10px;
+}
+.phimm {
+  flex-direction: column;
+  border: 2px solid red;
+  width: 300px;
+  height: 150px;
+}
+.phimbo {
+  width: 300px;
+  height: 150px;
+}
+.phimbo2 {
+  color: rgb(241, 158, 3);
+  font-weight: bold;
+  font-size: 20px;
+}
+.phimbo2:hover {
+  color: aliceblue;
+}
+.phimbo:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+/* ---------CSS index3-------------- */
+.phimchieurap {
+  display: flex;
+  gap: 20px;
+}
+.phimchieurap2 {
+  flex-direction: column;
+}
+.phimchieurap3 {
+  /* border: 2px solid red; */
+}
+.phimchieurap33 {
+  display: flex;
+  width: 200px;
+  height: 300px;
+}
+.phimchieurap33:hover {
+  transform: scale(1.6);
+  filter: brightness(1.5);
+}
+.phimchieurap4 {
+  color: rgb(241, 158, 3);
+  font-weight: bold;
+  font-size: 20px;
+}
+.phimchieurap4:hover {
+  color: aliceblue;
+}
+
+/* ---------CSS index4-------------- */
+.Phimhoathinh {
+  display: flex;
+  gap: 10px;
+}
+.phimhoathinh1 {
+  display: flex;
+  flex-direction: column;
+}
+.phimhoathinh22 {
+  width: 400px;
+  height: 250px;
+}
+.phimhoathinh22:hover {
+  transform: scale(1.8);
+  filter: brightness(1.3);
+}
+.phimhoathinh3 {
+  color: rgb(241, 158, 3);
+  font-weight: bold;
+  font-size: 20px;
+}
+.phimhoathinh3:hover {
+  color: aliceblue;
+}
